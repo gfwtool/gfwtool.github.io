@@ -41,7 +41,6 @@ image: https://howandbest.com/wp-content/uploads/2025/12/telegram-vpn.jpg
 
 Telegram（电报）是国内用户比较常用的海外即时通信软件，但在中国大陆网络环境下，直接连接经常会出现消息发送失败、长时间显示 Connecting、图片加载缓慢等问题。选择 Telegram VPN 时，除了能否正常连接，还需要关注代理线路能否长时间保持在线，毕竟即时通信软件与普通网页浏览不同，频繁断线容易影响消息接收和沟通效率。
 
-> [!TIP]
 > Starfirewall 提供香港、日本、新加坡、台湾、韩国及美国等地区的代理节点。对于以文字聊天、群组交流为主的 Telegram 用户，可以优先选择延迟较低的亚洲线路；如果经常浏览频道、下载大型文件或观看群组内的视频，则可以结合实际下载速度选择其他节点，不必始终使用同一条线路。
 
 Telegram 本身支持 SOCKS5 和 MTProto 代理，但如果平时还需要使用其他海外应用，直接通过 Starfirewall 搭配 FlClash、Shadowrocket 等客户端连接会更加方便。利用规则分流功能，可以让 Telegram 保持代理连接，同时不影响微信等国内通信软件的正常使用。
