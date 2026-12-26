@@ -1,4 +1,4 @@
-title: "How&Best"
+title: "GFWTool"
 email: gmail@gmail.com
 timezone: UTC
 baseurl: "/"
@@ -48,6 +48,7 @@ social:
 # Plugins
 plugins: 
 - jekyll-paginate
+- jekyll-sitemap
 - jekyll-feed
 - jekyll-seo-tag
 - jekyll-archives
