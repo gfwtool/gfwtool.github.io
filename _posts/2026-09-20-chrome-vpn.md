@@ -46,7 +46,6 @@ image: https://howandbest.com/wp-content/uploads/2025/12/chrome-vpn.jpg
 
 不少用户习惯通过 Chrome 浏览器访问 Google、YouTube、Gmail 和 ChatGPT，因此在寻找 Chrome VPN 时，往往会优先考虑浏览器扩展。不过，传统 VPN 插件通常只能代理浏览器内部的网络流量，而 Starfirewall 采用的是独立代理客户端与 Chrome 浏览器配合使用的方式，不局限于单一浏览器，能够覆盖更加丰富的网络访问场景。
 
-> [!TIP]
 > 在 Windows 或 macOS 上安装 FlClash 等兼容客户端并导入 Starfirewall 的订阅链接后，开启系统代理即可通过 Chrome 访问海外网站，无需额外安装 VPN 扩展程序。这种方式不会占用浏览器的扩展程序资源，即使关闭 Chrome 或更换其他浏览器，也不需要重新配置代理。
 
 对于经常在 Chrome 中打开多个网页的用户，智能规则分流能够带来不少便利。例如，在不同标签页中同时使用百度、淘宝、Google 和 YouTube，客户端可以根据访问目标自动选择直连或代理，避免国内网页也绕道海外服务器。Starfirewall 提供的香港、日本、新加坡、美国等地区节点，也让用户在浏览海外网页时拥有更多线路选择。
